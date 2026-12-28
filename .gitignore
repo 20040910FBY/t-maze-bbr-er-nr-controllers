@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+code-submission/webots_path.txt
+code-submission/results/REPRO_*/
+code-submission/repro_reports/

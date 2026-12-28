@@ -1,0 +1,41 @@
+{
+  "run_id": "D0037_2026-12-04_er_v1_on_v2",
+  "commit": "redacted",
+  "config": {
+    "run_id": "D0037_2026-12-04_er_v1_on_v2",
+    "controller": "er",
+    "world": "worlds/t_maze_er.wbt",
+    "mazes": [
+      "A",
+      "B"
+    ],
+    "trials_per_maze": 1,
+    "seed": 20261204,
+    "mode": "evolve",
+    "noise_sigma": 0.0,
+    "notes": "v1 algorithm (feedforward, fitness v1) retrained on updated reward zone (protocol v2, edge 0.35) in worktree 7390892; same seed/config.",
+    "params": {},
+    "er": {
+      "population": 30,
+      "generations": 30,
+      "hidden": 8,
+      "inputs": 11,
+      "outputs": 2,
+      "tournament": 5,
+      "crossover_rate": 0.6,
+      "mutation_rate": 0.1,
+      "mutation_sigma": 0.2,
+      "elite": 2,
+      "stop_patience": 5,
+      "seed": 20261204,
+      "log_steps": false
+    },
+    "marker_override": null
+  },
+  "machine": "redacted",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "webots": "R2023b",
+  "protocol_version": "v2",
+  "started_at": "2026-12-01T08:32:32.118139+00:00"
+}

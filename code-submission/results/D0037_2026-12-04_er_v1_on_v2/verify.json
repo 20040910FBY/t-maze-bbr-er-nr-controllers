@@ -1,0 +1,64 @@
+{
+  "run_id": "D0037_2026-12-04_er_v1_on_v2",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "mode_evolve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "history_rows",
+      "passed": true,
+      "detail": "history=30 summary=30"
+    },
+    {
+      "name": "trial_count",
+      "passed": true,
+      "detail": "summary=1800 rows=1800 expected=1800"
+    },
+    {
+      "name": "history_best_matches_summary",
+      "passed": true,
+      "detail": "history=118.977 summary=118.97704211375736"
+    },
+    {
+      "name": "scores_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "outcomes_valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "contacts_non_negative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "best_json",
+      "passed": true,
+      "detail": "models/er_best.json"
+    },
+    {
+      "name": "best_genome_length",
+      "passed": true,
+      "detail": "len=112 expected=112"
+    },
+    {
+      "name": "best_fitness_matches",
+      "passed": true,
+      "detail": "json=118.97704211375736 summary=118.97704211375736"
+    },
+    {
+      "name": "checkpoint",
+      "passed": true,
+      "detail": "not included in compact results; skipped"
+    }
+  ],
+  "n_trials": 1800,
+  "generations": 30,
+  "best_fitness": 118.97704211375736
+}

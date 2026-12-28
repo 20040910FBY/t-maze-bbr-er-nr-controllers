@@ -1,0 +1,29 @@
+{
+  "run_id": "D0037_2026-12-04_er_v1_on_v2",
+  "controller": "er",
+  "world": "worlds/t_maze_er.wbt",
+  "mazes": [
+    "A",
+    "B"
+  ],
+  "trials_per_maze": 1,
+  "seed": 20261204,
+  "mode": "evolve",
+  "noise_sigma": 0.0,
+  "notes": "v1 algorithm (feedforward, fitness v1) retrained on updated reward zone (protocol v2, edge 0.35) in worktree 7390892; same seed/config.",
+  "er": {
+    "population": 30,
+    "generations": 30,
+    "hidden": 8,
+    "inputs": 11,
+    "outputs": 2,
+    "tournament": 5,
+    "crossover_rate": 0.6,
+    "mutation_rate": 0.1,
+    "mutation_sigma": 0.2,
+    "elite": 2,
+    "stop_patience": 5,
+    "seed": 20261204,
+    "log_steps": false
+  }
+}

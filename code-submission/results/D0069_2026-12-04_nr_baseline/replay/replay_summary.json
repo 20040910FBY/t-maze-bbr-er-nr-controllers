@@ -1,0 +1,142 @@
+{
+  "run_id": "D0069_2026-12-04_nr_baseline",
+  "method": "fixed recorded sensors; replay motor never fed back",
+  "per_maze": {
+    "A": {
+      "trials": 10,
+      "max_abs_diff_v": 4.9974250734052816e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "B": {
+      "trials": 10,
+      "max_abs_diff_v": 4.999437850505828e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    }
+  },
+  "per_trial": {
+    "1": {
+      "maze": "A",
+      "n": 1005,
+      "max_abs_diff_v": 4.9974250734052816e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "2": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.999062524702058e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    },
+    "3": {
+      "maze": "A",
+      "n": 1018,
+      "max_abs_diff_v": 4.99220007350587e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "4": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.996019647318661e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    },
+    "5": {
+      "maze": "A",
+      "n": 1018,
+      "max_abs_diff_v": 4.99220007350587e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "6": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.996019647318661e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    },
+    "7": {
+      "maze": "A",
+      "n": 1013,
+      "max_abs_diff_v": 4.99220007350587e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "8": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.996019647318661e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    },
+    "9": {
+      "maze": "A",
+      "n": 1019,
+      "max_abs_diff_v": 4.99220007350587e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "10": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.999437850505828e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    },
+    "11": {
+      "maze": "A",
+      "n": 1012,
+      "max_abs_diff_v": 4.99220007350587e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "12": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.996019647318661e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    },
+    "13": {
+      "maze": "A",
+      "n": 1018,
+      "max_abs_diff_v": 4.99220007350587e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "14": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.996019647318661e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    },
+    "15": {
+      "maze": "A",
+      "n": 1012,
+      "max_abs_diff_v": 4.99220007350587e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "16": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.9982210168941776e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    },
+    "17": {
+      "maze": "A",
+      "n": 1018,
+      "max_abs_diff_v": 4.99220007350587e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "18": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.996019647318661e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    },
+    "19": {
+      "maze": "A",
+      "n": 1013,
+      "max_abs_diff_v": 4.993954041632165e-05,
+      "max_abs_diff_trace": 4.992215834320746e-05
+    },
+    "20": {
+      "maze": "B",
+      "n": 998,
+      "max_abs_diff_v": 4.996019647318661e-05,
+      "max_abs_diff_trace": 4.999572898634064e-05
+    }
+  },
+  "overall": {
+    "max_abs_diff_v": 4.999437850505828e-05,
+    "max_abs_diff_trace": 4.999572898634064e-05
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "D0076_2026-12-04_t4_er_30",
+  "controller": "er",
+  "world": "worlds/t_maze_er.wbt",
+  "mazes": [
+    "A",
+    "B"
+  ],
+  "trials_per_maze": 30,
+  "seed": 20261204,
+  "mode": "evaluate",
+  "noise_sigma": 0.0,
+  "notes": "Task4 ER D0037 30/maze.",
+  "er": {
+    "hidden": 8,
+    "inputs": 11,
+    "outputs": 2,
+    "log_steps": true
+  },
+  "params": {
+    "start_yaw_jitter_deg": 0.0
+  }
+}

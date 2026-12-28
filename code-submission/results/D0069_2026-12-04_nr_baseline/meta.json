@@ -1,0 +1,46 @@
+{
+  "run_id": "D0069_2026-12-04_nr_baseline",
+  "commit": "redacted",
+  "config": {
+    "run_id": "D0069_2026-12-04_nr_baseline",
+    "controller": "nr",
+    "world": "worlds/t_maze_nr.wbt",
+    "mazes": [
+      "A",
+      "B"
+    ],
+    "trials_per_maze": 10,
+    "seed": 20261204,
+    "mode": "trials",
+    "noise_sigma": 0.0,
+    "notes": "NR baseline 10 trials/maze: LIF SNN, M+J gated T, A wall-follow left, B cue right.",
+    "params": {
+      "substeps": 32.0,
+      "tau_m": 0.02,
+      "tau_m_mem": 0.5,
+      "tau_m_turn": 1.0,
+      "tau_syn": 0.2,
+      "v_th": 1.0,
+      "v_reset": 0.0,
+      "refractory": 0.002,
+      "g_ground": 4.0,
+      "g_prox": 3.0,
+      "k_forward": 1.5,
+      "k_turn": 2.0,
+      "k_wall": 1.0,
+      "k_avoid": 1.5,
+      "v_bias": 0.0,
+      "tau_m_dist": 10.0,
+      "tau_syn_mem": 0.5,
+      "tau_syn_dist": 2.0
+    },
+    "er": {},
+    "marker_override": null
+  },
+  "machine": "redacted",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "webots": "R2023b",
+  "protocol_version": "v2",
+  "started_at": "2026-12-01T13:07:22.466953+00:00"
+}

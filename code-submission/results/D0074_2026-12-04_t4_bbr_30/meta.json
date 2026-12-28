@@ -1,0 +1,53 @@
+{
+  "run_id": "D0074_2026-12-04_t4_bbr_30",
+  "commit": "redacted",
+  "config": {
+    "run_id": "D0074_2026-12-04_t4_bbr_30",
+    "controller": "bbr",
+    "world": "worlds/t_maze_bbr.wbt",
+    "mazes": [
+      "A",
+      "B"
+    ],
+    "trials_per_maze": 30,
+    "seed": 20261204,
+    "mode": "trials",
+    "noise_sigma": 0.0,
+    "notes": "Task4 BBR 30/maze.",
+    "params": {
+      "base_speed": 1.4,
+      "corridor_gain": 0.5,
+      "corridor_deadband": 0.04,
+      "steer_smoothing": 0.7,
+      "wall_target": 0.1,
+      "wall_gain": 4.0,
+      "steer_limit": 1.2,
+      "avoid_threshold": 0.45,
+      "side_contact_threshold": 0.28,
+      "avoid_speed": 0.5,
+      "avoid_steer": 1.4,
+      "marker_threshold": 0.6,
+      "marker_confirm_steps": 10.0,
+      "right_activation_on": 0.8,
+      "right_hold_threshold": 0.02,
+      "right_decay_tau": 8.0,
+      "opening_threshold": 0.05,
+      "wall_recent_tau": 16.0,
+      "wall_recent_min": 0.02,
+      "junction_distance_m": 0.48,
+      "turn_cooldown_m": 0.5,
+      "turn_duration": 1.7,
+      "turn_inner": 0.2,
+      "turn_outer": 2.5,
+      "start_yaw_jitter_deg": 0.0
+    },
+    "er": {},
+    "marker_override": null
+  },
+  "machine": "redacted",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "webots": "R2023b",
+  "protocol_version": "v2",
+  "started_at": "2026-12-01T13:50:09.251253+00:00"
+}

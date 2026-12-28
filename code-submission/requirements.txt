@@ -1,0 +1,19 @@
+# F21RO CW2 - Python dependencies
+#
+# No third-party Python packages are required by the submitted executable
+# code.  The controllers only use the Python standard library and the
+# Webots Python API (`controller`).
+#
+# Required environment:
+#   Python 3.10+ on PATH (and configured in Webots Preferences if it uses a
+#   custom interpreter path)
+#   Webots R2023b
+#
+# Webots R2023b does NOT bundle a Python interpreter.  Webots launches the
+# controllers with the "python" / "python3" command it finds (or the command
+# set in Webots Preferences).  Make sure that command exists before running
+# reproduce.py quick or run.  `reproduce.py check` verifies the PATH command.
+#
+# numpy / scikit-learn are allowed by the coursework but are not used here.
+# matplotlib is only for poster/video figures and is not imported by any
+# submitted controller.

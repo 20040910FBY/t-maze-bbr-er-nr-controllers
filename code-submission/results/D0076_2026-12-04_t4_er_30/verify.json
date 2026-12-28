@@ -1,0 +1,3413 @@
+{
+  "run_id": "D0076_2026-12-04_t4_er_30",
+  "status": "PASS",
+  "commit": "44448494bfe390d756d5d047aaf255a7a0b44025",
+  "checks": [
+    {
+      "name": "supervisor_rows",
+      "passed": true,
+      "detail": "36314 rows"
+    },
+    {
+      "name": "controller_rows",
+      "passed": true,
+      "detail": "36314 rows"
+    },
+    {
+      "name": "supervisor_header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "controller_header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "summary_n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial1_outcome",
+      "passed": true,
+      "detail": "live=wrong_turn@431 recomputed=wrong_turn@431"
+    },
+    {
+      "name": "trial1_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial1_row_delta",
+      "passed": true,
+      "detail": "supervisor=432 controller=432"
+    },
+    {
+      "name": "trial1_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial1_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial1_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial2_outcome",
+      "passed": true,
+      "detail": "live=success@554 recomputed=success@554"
+    },
+    {
+      "name": "trial2_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial2_row_delta",
+      "passed": true,
+      "detail": "supervisor=555 controller=555"
+    },
+    {
+      "name": "trial2_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial2_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial2_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial3_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial3_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial3_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial3_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial3_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial3_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.381"
+    },
+    {
+      "name": "trial4_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial4_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial4_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial4_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial4_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial4_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial5_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial5_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial5_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial5_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial5_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial5_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.378"
+    },
+    {
+      "name": "trial6_outcome",
+      "passed": true,
+      "detail": "live=success@570 recomputed=success@570"
+    },
+    {
+      "name": "trial6_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial6_row_delta",
+      "passed": true,
+      "detail": "supervisor=571 controller=571"
+    },
+    {
+      "name": "trial6_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial6_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial6_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial7_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial7_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial7_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial7_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial7_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial7_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.379"
+    },
+    {
+      "name": "trial8_outcome",
+      "passed": true,
+      "detail": "live=success@566 recomputed=success@566"
+    },
+    {
+      "name": "trial8_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial8_row_delta",
+      "passed": true,
+      "detail": "supervisor=567 controller=567"
+    },
+    {
+      "name": "trial8_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial8_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial8_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial9_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial9_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial9_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial9_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial9_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial9_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.377"
+    },
+    {
+      "name": "trial10_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial10_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial10_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial10_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial10_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial10_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial11_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial11_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial11_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial11_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial11_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial11_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.381"
+    },
+    {
+      "name": "trial12_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial12_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial12_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial12_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial12_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial12_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial13_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial13_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial13_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial13_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial13_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial13_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.382"
+    },
+    {
+      "name": "trial14_outcome",
+      "passed": true,
+      "detail": "live=success@570 recomputed=success@570"
+    },
+    {
+      "name": "trial14_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial14_row_delta",
+      "passed": true,
+      "detail": "supervisor=571 controller=571"
+    },
+    {
+      "name": "trial14_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial14_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial14_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial15_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial15_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial15_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial15_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial15_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial15_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.380"
+    },
+    {
+      "name": "trial16_outcome",
+      "passed": true,
+      "detail": "live=success@566 recomputed=success@566"
+    },
+    {
+      "name": "trial16_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial16_row_delta",
+      "passed": true,
+      "detail": "supervisor=567 controller=567"
+    },
+    {
+      "name": "trial16_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial16_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial16_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.350"
+    },
+    {
+      "name": "trial17_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial17_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial17_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial17_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial17_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial17_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.380"
+    },
+    {
+      "name": "trial18_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial18_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial18_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial18_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial18_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial18_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial19_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial19_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial19_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial19_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial19_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial19_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.382"
+    },
+    {
+      "name": "trial20_outcome",
+      "passed": true,
+      "detail": "live=success@566 recomputed=success@566"
+    },
+    {
+      "name": "trial20_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial20_row_delta",
+      "passed": true,
+      "detail": "supervisor=567 controller=567"
+    },
+    {
+      "name": "trial20_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial20_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial20_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial21_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial21_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial21_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial21_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial21_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial21_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.377"
+    },
+    {
+      "name": "trial22_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial22_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial22_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial22_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial22_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial22_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial23_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial23_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial23_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial23_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial23_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial23_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.383"
+    },
+    {
+      "name": "trial24_outcome",
+      "passed": true,
+      "detail": "live=success@570 recomputed=success@570"
+    },
+    {
+      "name": "trial24_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial24_row_delta",
+      "passed": true,
+      "detail": "supervisor=571 controller=571"
+    },
+    {
+      "name": "trial24_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial24_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial24_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial25_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial25_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial25_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial25_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial25_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial25_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.378"
+    },
+    {
+      "name": "trial26_outcome",
+      "passed": true,
+      "detail": "live=success@569 recomputed=success@569"
+    },
+    {
+      "name": "trial26_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial26_row_delta",
+      "passed": true,
+      "detail": "supervisor=570 controller=570"
+    },
+    {
+      "name": "trial26_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial26_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial26_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial27_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial27_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial27_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial27_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial27_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial27_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.383"
+    },
+    {
+      "name": "trial28_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial28_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial28_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial28_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial28_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial28_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.350"
+    },
+    {
+      "name": "trial29_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial29_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial29_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial29_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial29_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial29_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.380"
+    },
+    {
+      "name": "trial30_outcome",
+      "passed": true,
+      "detail": "live=success@569 recomputed=success@569"
+    },
+    {
+      "name": "trial30_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial30_row_delta",
+      "passed": true,
+      "detail": "supervisor=570 controller=570"
+    },
+    {
+      "name": "trial30_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial30_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial30_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial31_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial31_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial31_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial31_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial31_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial31_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.377"
+    },
+    {
+      "name": "trial32_outcome",
+      "passed": true,
+      "detail": "live=success@569 recomputed=success@569"
+    },
+    {
+      "name": "trial32_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial32_row_delta",
+      "passed": true,
+      "detail": "supervisor=570 controller=570"
+    },
+    {
+      "name": "trial32_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial32_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial32_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.347"
+    },
+    {
+      "name": "trial33_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial33_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial33_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial33_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial33_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial33_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.380"
+    },
+    {
+      "name": "trial34_outcome",
+      "passed": true,
+      "detail": "live=success@570 recomputed=success@570"
+    },
+    {
+      "name": "trial34_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial34_row_delta",
+      "passed": true,
+      "detail": "supervisor=571 controller=571"
+    },
+    {
+      "name": "trial34_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial34_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial34_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial35_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial35_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial35_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial35_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial35_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial35_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.375"
+    },
+    {
+      "name": "trial36_outcome",
+      "passed": true,
+      "detail": "live=success@570 recomputed=success@570"
+    },
+    {
+      "name": "trial36_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial36_row_delta",
+      "passed": true,
+      "detail": "supervisor=571 controller=571"
+    },
+    {
+      "name": "trial36_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial36_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial36_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial37_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial37_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial37_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial37_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial37_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial37_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.378"
+    },
+    {
+      "name": "trial38_outcome",
+      "passed": true,
+      "detail": "live=success@570 recomputed=success@570"
+    },
+    {
+      "name": "trial38_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial38_row_delta",
+      "passed": true,
+      "detail": "supervisor=571 controller=571"
+    },
+    {
+      "name": "trial38_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial38_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial38_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial39_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial39_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial39_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial39_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial39_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial39_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.380"
+    },
+    {
+      "name": "trial40_outcome",
+      "passed": true,
+      "detail": "live=success@569 recomputed=success@569"
+    },
+    {
+      "name": "trial40_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial40_row_delta",
+      "passed": true,
+      "detail": "supervisor=570 controller=570"
+    },
+    {
+      "name": "trial40_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial40_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial40_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial41_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial41_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial41_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial41_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial41_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial41_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.381"
+    },
+    {
+      "name": "trial42_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial42_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial42_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial42_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial42_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial42_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial43_outcome",
+      "passed": true,
+      "detail": "live=success@647 recomputed=success@647"
+    },
+    {
+      "name": "trial43_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial43_row_delta",
+      "passed": true,
+      "detail": "supervisor=648 controller=648"
+    },
+    {
+      "name": "trial43_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial43_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial43_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.377"
+    },
+    {
+      "name": "trial44_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial44_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial44_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial44_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial44_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial44_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.347"
+    },
+    {
+      "name": "trial45_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial45_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial45_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial45_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial45_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial45_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.380"
+    },
+    {
+      "name": "trial46_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial46_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial46_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial46_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial46_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial46_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.351"
+    },
+    {
+      "name": "trial47_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial47_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial47_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial47_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial47_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial47_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.380"
+    },
+    {
+      "name": "trial48_outcome",
+      "passed": true,
+      "detail": "live=success@567 recomputed=success@567"
+    },
+    {
+      "name": "trial48_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial48_row_delta",
+      "passed": true,
+      "detail": "supervisor=568 controller=568"
+    },
+    {
+      "name": "trial48_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial48_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial48_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.347"
+    },
+    {
+      "name": "trial49_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial49_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial49_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial49_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial49_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial49_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.379"
+    },
+    {
+      "name": "trial50_outcome",
+      "passed": true,
+      "detail": "live=success@570 recomputed=success@570"
+    },
+    {
+      "name": "trial50_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial50_row_delta",
+      "passed": true,
+      "detail": "supervisor=571 controller=571"
+    },
+    {
+      "name": "trial50_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial50_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial50_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial51_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial51_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial51_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial51_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial51_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial51_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.379"
+    },
+    {
+      "name": "trial52_outcome",
+      "passed": true,
+      "detail": "live=success@569 recomputed=success@569"
+    },
+    {
+      "name": "trial52_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial52_row_delta",
+      "passed": true,
+      "detail": "supervisor=570 controller=570"
+    },
+    {
+      "name": "trial52_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial52_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial52_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial53_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial53_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial53_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial53_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial53_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial53_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.378"
+    },
+    {
+      "name": "trial54_outcome",
+      "passed": true,
+      "detail": "live=success@569 recomputed=success@569"
+    },
+    {
+      "name": "trial54_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial54_row_delta",
+      "passed": true,
+      "detail": "supervisor=570 controller=570"
+    },
+    {
+      "name": "trial54_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial54_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial54_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial55_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial55_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial55_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial55_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial55_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial55_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.381"
+    },
+    {
+      "name": "trial56_outcome",
+      "passed": true,
+      "detail": "live=success@570 recomputed=success@570"
+    },
+    {
+      "name": "trial56_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial56_row_delta",
+      "passed": true,
+      "detail": "supervisor=571 controller=571"
+    },
+    {
+      "name": "trial56_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial56_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial56_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "trial57_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial57_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial57_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial57_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial57_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial57_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.380"
+    },
+    {
+      "name": "trial58_outcome",
+      "passed": true,
+      "detail": "live=success@566 recomputed=success@566"
+    },
+    {
+      "name": "trial58_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial58_row_delta",
+      "passed": true,
+      "detail": "supervisor=567 controller=567"
+    },
+    {
+      "name": "trial58_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial58_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial58_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.348"
+    },
+    {
+      "name": "trial59_outcome",
+      "passed": true,
+      "detail": "live=success@648 recomputed=success@648"
+    },
+    {
+      "name": "trial59_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial59_row_delta",
+      "passed": true,
+      "detail": "supervisor=649 controller=649"
+    },
+    {
+      "name": "trial59_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial59_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial59_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.377"
+    },
+    {
+      "name": "trial60_outcome",
+      "passed": true,
+      "detail": "live=success@570 recomputed=success@570"
+    },
+    {
+      "name": "trial60_reset",
+      "passed": true,
+      "detail": "step=0 reset=1 v=(0.0,0.0)"
+    },
+    {
+      "name": "trial60_row_delta",
+      "passed": true,
+      "detail": "supervisor=571 controller=571"
+    },
+    {
+      "name": "trial60_finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial60_raw_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "trial60_speed_bound",
+      "passed": true,
+      "detail": "max_sum=5.349"
+    },
+    {
+      "name": "outcome_counts",
+      "passed": true,
+      "detail": "recomputed={'success': 59, 'wrong_turn': 1, 'timeout': 0, 'stuck': 0} summary={'success': 59, 'wrong_turn': 1, 'timeout': 0, 'stuck': 0}"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": 1,
+      "maze": "A",
+      "outcome": "wrong_turn",
+      "outcome_step": 431,
+      "samples": 432,
+      "path_length_m": 0.6296,
+      "path_efficiency": 1.0,
+      "turn_angle_error_deg": 179.98,
+      "wheel_effort": 67.6727,
+      "direction_reversals": 14,
+      "stop_and_go_events": 0,
+      "collision_episodes": 4,
+      "wall_hug_durations_s": [
+        4.768,
+        4.064,
+        2.688,
+        0.672
+      ],
+      "max_wall_hug_s": 4.768,
+      "contact_fraction": 0.44212962962962965,
+      "recovery_times_s": [
+        4.096,
+        3.392,
+        2.688,
+        0.672
+      ],
+      "max_recovery_s": 4.096,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 2,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 554,
+      "samples": 555,
+      "path_length_m": 0.8326,
+      "path_efficiency": 0.9008,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 87.8572,
+      "direction_reversals": 16,
+      "stop_and_go_events": 0,
+      "collision_episodes": 4,
+      "wall_hug_durations_s": [
+        4.288,
+        3.616,
+        4.0,
+        2.016
+      ],
+      "max_wall_hug_s": 4.288,
+      "contact_fraction": 0.36576576576576575,
+      "recovery_times_s": [
+        3.616,
+        2.944,
+        4.0,
+        2.016
+      ],
+      "max_recovery_s": 4.0,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 3,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8776,
+      "path_efficiency": 0.8546,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.2086,
+      "direction_reversals": 55,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 4,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.8333,
+      "path_efficiency": 0.9001,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.0895,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.056,
+        4.032,
+        2.08
+      ],
+      "max_wall_hug_s": 5.056,
+      "contact_fraction": 0.4295774647887324,
+      "recovery_times_s": [
+        4.352,
+        4.032,
+        2.08
+      ],
+      "max_recovery_s": 4.352,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 5,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8778,
+      "path_efficiency": 0.8544,
+      "turn_angle_error_deg": 1.79,
+      "wheel_effort": 105.2107,
+      "direction_reversals": 69,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 6,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 570,
+      "samples": 571,
+      "path_length_m": 0.8327,
+      "path_efficiency": 0.9007,
+      "turn_angle_error_deg": 0.01,
+      "wheel_effort": 89.5164,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.12,
+        4.096,
+        2.144
+      ],
+      "max_wall_hug_s": 5.12,
+      "contact_fraction": 0.4343257443082312,
+      "recovery_times_s": [
+        4.416,
+        4.096,
+        2.144
+      ],
+      "max_recovery_s": 4.416,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 7,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8774,
+      "path_efficiency": 0.8548,
+      "turn_angle_error_deg": 1.76,
+      "wheel_effort": 105.2139,
+      "direction_reversals": 63,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 8,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 566,
+      "samples": 567,
+      "path_length_m": 0.832,
+      "path_efficiency": 0.9014,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 88.9149,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.056,
+        4.0,
+        2.08
+      ],
+      "max_wall_hug_s": 5.056,
+      "contact_fraction": 0.43738977072310403,
+      "recovery_times_s": [
+        4.384,
+        4.0,
+        2.08
+      ],
+      "max_recovery_s": 4.384,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 9,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8778,
+      "path_efficiency": 0.8544,
+      "turn_angle_error_deg": 1.78,
+      "wheel_effort": 105.2114,
+      "direction_reversals": 66,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 10,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.8321,
+      "path_efficiency": 0.9013,
+      "turn_angle_error_deg": 0.01,
+      "wheel_effort": 89.0663,
+      "direction_reversals": 29,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.128,
+        2.112
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43838028169014087,
+      "recovery_times_s": [
+        4.384,
+        4.128,
+        2.112
+      ],
+      "max_recovery_s": 4.384,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 11,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8778,
+      "path_efficiency": 0.8544,
+      "turn_angle_error_deg": 1.79,
+      "wheel_effort": 105.2037,
+      "direction_reversals": 63,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 12,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.833,
+      "path_efficiency": 0.9003,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.073,
+      "direction_reversals": 31,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.12,
+        4.032,
+        2.112
+      ],
+      "max_wall_hug_s": 5.12,
+      "contact_fraction": 0.44014084507042256,
+      "recovery_times_s": [
+        4.448,
+        4.032,
+        2.112
+      ],
+      "max_recovery_s": 4.448,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 13,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8778,
+      "path_efficiency": 0.8544,
+      "turn_angle_error_deg": 1.8,
+      "wheel_effort": 105.2064,
+      "direction_reversals": 61,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 14,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 570,
+      "samples": 571,
+      "path_length_m": 0.8336,
+      "path_efficiency": 0.8997,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.5364,
+      "direction_reversals": 41,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.056,
+        4.128,
+        2.144
+      ],
+      "max_wall_hug_s": 5.056,
+      "contact_fraction": 0.436077057793345,
+      "recovery_times_s": [
+        4.352,
+        4.128,
+        2.144
+      ],
+      "max_recovery_s": 4.352,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 15,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8776,
+      "path_efficiency": 0.8546,
+      "turn_angle_error_deg": 1.78,
+      "wheel_effort": 105.2114,
+      "direction_reversals": 68,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 16,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 566,
+      "samples": 567,
+      "path_length_m": 0.832,
+      "path_efficiency": 0.9014,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 88.9142,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 4,
+      "wall_hug_durations_s": [
+        5.632,
+        5.056,
+        4.0,
+        2.016
+      ],
+      "max_wall_hug_s": 5.632,
+      "contact_fraction": 0.43562610229276894,
+      "recovery_times_s": [
+        4.96,
+        4.384,
+        4.0,
+        2.016
+      ],
+      "max_recovery_s": 4.96,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 17,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8778,
+      "path_efficiency": 0.8544,
+      "turn_angle_error_deg": 1.79,
+      "wheel_effort": 105.2053,
+      "direction_reversals": 71,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 18,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.8334,
+      "path_efficiency": 0.8999,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.0797,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 4,
+      "wall_hug_durations_s": [
+        5.664,
+        5.12,
+        4.032,
+        2.08
+      ],
+      "max_wall_hug_s": 5.664,
+      "contact_fraction": 0.44190140845070425,
+      "recovery_times_s": [
+        4.992,
+        4.448,
+        4.032,
+        2.08
+      ],
+      "max_recovery_s": 4.992,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 19,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8778,
+      "path_efficiency": 0.8544,
+      "turn_angle_error_deg": 1.8,
+      "wheel_effort": 105.2157,
+      "direction_reversals": 71,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 20,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 566,
+      "samples": 567,
+      "path_length_m": 0.8318,
+      "path_efficiency": 0.9017,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 88.9146,
+      "direction_reversals": 37,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.032,
+        2.112
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43738977072310403,
+      "recovery_times_s": [
+        4.416,
+        4.032,
+        2.112
+      ],
+      "max_recovery_s": 4.416,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 21,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8774,
+      "path_efficiency": 0.8548,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.2077,
+      "direction_reversals": 71,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 22,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.8327,
+      "path_efficiency": 0.9007,
+      "turn_angle_error_deg": 0.01,
+      "wheel_effort": 89.0813,
+      "direction_reversals": 35,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.032,
+        2.08
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43485915492957744,
+      "recovery_times_s": [
+        4.384,
+        4.032,
+        2.08
+      ],
+      "max_recovery_s": 4.384,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 23,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8776,
+      "path_efficiency": 0.8546,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.2221,
+      "direction_reversals": 67,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 24,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 570,
+      "samples": 571,
+      "path_length_m": 0.8334,
+      "path_efficiency": 0.8999,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.5697,
+      "direction_reversals": 27,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        4.992,
+        4.096,
+        2.112
+      ],
+      "max_wall_hug_s": 4.992,
+      "contact_fraction": 0.4290718038528897,
+      "recovery_times_s": [
+        4.32,
+        4.096,
+        2.112
+      ],
+      "max_recovery_s": 4.32,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 25,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8775,
+      "path_efficiency": 0.8547,
+      "turn_angle_error_deg": 1.78,
+      "wheel_effort": 105.2009,
+      "direction_reversals": 57,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 26,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 569,
+      "samples": 570,
+      "path_length_m": 0.8338,
+      "path_efficiency": 0.8995,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.4001,
+      "direction_reversals": 43,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.056,
+        3.968,
+        2.048
+      ],
+      "max_wall_hug_s": 5.056,
+      "contact_fraction": 0.4263157894736842,
+      "recovery_times_s": [
+        4.352,
+        3.968,
+        2.048
+      ],
+      "max_recovery_s": 4.352,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 27,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8777,
+      "path_efficiency": 0.8545,
+      "turn_angle_error_deg": 1.79,
+      "wheel_effort": 105.2141,
+      "direction_reversals": 63,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 28,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.8318,
+      "path_efficiency": 0.9017,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.0284,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.152,
+        4.032,
+        2.048
+      ],
+      "max_wall_hug_s": 5.152,
+      "contact_fraction": 0.44014084507042256,
+      "recovery_times_s": [
+        4.48,
+        4.032,
+        2.048
+      ],
+      "max_recovery_s": 4.48,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 29,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8771,
+      "path_efficiency": 0.8551,
+      "turn_angle_error_deg": 1.74,
+      "wheel_effort": 105.2098,
+      "direction_reversals": 59,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 30,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 569,
+      "samples": 570,
+      "path_length_m": 0.8328,
+      "path_efficiency": 0.9006,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.3725,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.0,
+        2.112
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43508771929824563,
+      "recovery_times_s": [
+        4.416,
+        4.0,
+        2.112
+      ],
+      "max_recovery_s": 4.416,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 31,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8777,
+      "path_efficiency": 0.8545,
+      "turn_angle_error_deg": 1.83,
+      "wheel_effort": 105.2069,
+      "direction_reversals": 61,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 32,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 569,
+      "samples": 570,
+      "path_length_m": 0.8327,
+      "path_efficiency": 0.9007,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.3809,
+      "direction_reversals": 37,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.064,
+        2.112
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43333333333333335,
+      "recovery_times_s": [
+        4.384,
+        4.064,
+        2.112
+      ],
+      "max_recovery_s": 4.384,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 33,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8776,
+      "path_efficiency": 0.8546,
+      "turn_angle_error_deg": 1.79,
+      "wheel_effort": 105.2251,
+      "direction_reversals": 67,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 34,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 570,
+      "samples": 571,
+      "path_length_m": 0.8341,
+      "path_efficiency": 0.8992,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.5323,
+      "direction_reversals": 35,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.12,
+        4.0,
+        2.048
+      ],
+      "max_wall_hug_s": 5.12,
+      "contact_fraction": 0.43257443082311736,
+      "recovery_times_s": [
+        4.448,
+        4.0,
+        2.048
+      ],
+      "max_recovery_s": 4.448,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 35,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8773,
+      "path_efficiency": 0.8549,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.2134,
+      "direction_reversals": 64,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 36,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 570,
+      "samples": 571,
+      "path_length_m": 0.8328,
+      "path_efficiency": 0.9006,
+      "turn_angle_error_deg": 0.01,
+      "wheel_effort": 89.5242,
+      "direction_reversals": 35,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.056,
+        4.096,
+        2.112
+      ],
+      "max_wall_hug_s": 5.056,
+      "contact_fraction": 0.4308231173380035,
+      "recovery_times_s": [
+        4.352,
+        4.096,
+        2.112
+      ],
+      "max_recovery_s": 4.352,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 37,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8773,
+      "path_efficiency": 0.8549,
+      "turn_angle_error_deg": 1.74,
+      "wheel_effort": 105.2106,
+      "direction_reversals": 59,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 38,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 570,
+      "samples": 571,
+      "path_length_m": 0.8332,
+      "path_efficiency": 0.9001,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.527,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.064,
+        2.08
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.4290718038528897,
+      "recovery_times_s": [
+        4.384,
+        4.064,
+        2.08
+      ],
+      "max_recovery_s": 4.384,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 39,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8777,
+      "path_efficiency": 0.8545,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.2009,
+      "direction_reversals": 57,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 40,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 569,
+      "samples": 570,
+      "path_length_m": 0.8334,
+      "path_efficiency": 0.8999,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.3972,
+      "direction_reversals": 29,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.032,
+        2.048
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43157894736842106,
+      "recovery_times_s": [
+        4.384,
+        4.032,
+        2.048
+      ],
+      "max_recovery_s": 4.384,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 41,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8775,
+      "path_efficiency": 0.8547,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.2042,
+      "direction_reversals": 57,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 42,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.8324,
+      "path_efficiency": 0.901,
+      "turn_angle_error_deg": 0.01,
+      "wheel_effort": 89.0796,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.056,
+        4.096,
+        2.112
+      ],
+      "max_wall_hug_s": 5.056,
+      "contact_fraction": 0.43309859154929575,
+      "recovery_times_s": [
+        4.352,
+        4.096,
+        2.112
+      ],
+      "max_recovery_s": 4.352,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 43,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 647,
+      "samples": 648,
+      "path_length_m": 0.8765,
+      "path_efficiency": 0.8557,
+      "turn_angle_error_deg": 1.79,
+      "wheel_effort": 105.0544,
+      "direction_reversals": 55,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.72
+      ],
+      "max_wall_hug_s": 10.72,
+      "contact_fraction": 0.5169753086419753,
+      "recovery_times_s": [
+        10.72
+      ],
+      "max_recovery_s": 10.72,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 44,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.8321,
+      "path_efficiency": 0.9013,
+      "turn_angle_error_deg": 0.01,
+      "wheel_effort": 89.0714,
+      "direction_reversals": 31,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.096,
+        2.08
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43485915492957744,
+      "recovery_times_s": [
+        4.384,
+        4.096,
+        2.08
+      ],
+      "max_recovery_s": 4.384,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 45,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8776,
+      "path_efficiency": 0.8546,
+      "turn_angle_error_deg": 1.8,
+      "wheel_effort": 105.2054,
+      "direction_reversals": 67,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 46,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.8335,
+      "path_efficiency": 0.8998,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.0844,
+      "direction_reversals": 35,
+      "stop_and_go_events": 0,
+      "collision_episodes": 4,
+      "wall_hug_durations_s": [
+        5.632,
+        5.056,
+        4.032,
+        2.08
+      ],
+      "max_wall_hug_s": 5.632,
+      "contact_fraction": 0.43661971830985913,
+      "recovery_times_s": [
+        4.96,
+        4.384,
+        4.032,
+        2.08
+      ],
+      "max_recovery_s": 4.96,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 47,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8778,
+      "path_efficiency": 0.8545,
+      "turn_angle_error_deg": 1.81,
+      "wheel_effort": 105.206,
+      "direction_reversals": 55,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 48,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 567,
+      "samples": 568,
+      "path_length_m": 0.8331,
+      "path_efficiency": 0.9002,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.0756,
+      "direction_reversals": 27,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.032,
+        2.048
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43309859154929575,
+      "recovery_times_s": [
+        4.416,
+        4.032,
+        2.048
+      ],
+      "max_recovery_s": 4.416,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 49,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8775,
+      "path_efficiency": 0.8547,
+      "turn_angle_error_deg": 1.76,
+      "wheel_effort": 105.2119,
+      "direction_reversals": 71,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 50,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 570,
+      "samples": 571,
+      "path_length_m": 0.8334,
+      "path_efficiency": 0.9,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.5295,
+      "direction_reversals": 35,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.12,
+        4.032,
+        2.08
+      ],
+      "max_wall_hug_s": 5.12,
+      "contact_fraction": 0.4343257443082312,
+      "recovery_times_s": [
+        4.416,
+        4.032,
+        2.08
+      ],
+      "max_recovery_s": 4.416,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 51,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8774,
+      "path_efficiency": 0.8548,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.228,
+      "direction_reversals": 65,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 52,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 569,
+      "samples": 570,
+      "path_length_m": 0.8328,
+      "path_efficiency": 0.9005,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.4245,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.024,
+        4.032,
+        2.08
+      ],
+      "max_wall_hug_s": 5.024,
+      "contact_fraction": 0.4298245614035088,
+      "recovery_times_s": [
+        4.352,
+        4.032,
+        2.08
+      ],
+      "max_recovery_s": 4.352,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 53,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8773,
+      "path_efficiency": 0.8549,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.21,
+      "direction_reversals": 65,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 54,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 569,
+      "samples": 570,
+      "path_length_m": 0.8343,
+      "path_efficiency": 0.899,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.4117,
+      "direction_reversals": 37,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.0,
+        2.08
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43157894736842106,
+      "recovery_times_s": [
+        4.384,
+        4.0,
+        2.08
+      ],
+      "max_recovery_s": 4.384,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 55,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8773,
+      "path_efficiency": 0.8549,
+      "turn_angle_error_deg": 1.75,
+      "wheel_effort": 105.2125,
+      "direction_reversals": 55,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 56,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 570,
+      "samples": 571,
+      "path_length_m": 0.834,
+      "path_efficiency": 0.8993,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.5274,
+      "direction_reversals": 33,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.032,
+        2.112
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.436077057793345,
+      "recovery_times_s": [
+        4.416,
+        4.032,
+        2.112
+      ],
+      "max_recovery_s": 4.416,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 57,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8776,
+      "path_efficiency": 0.8546,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.2,
+      "direction_reversals": 61,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 58,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 566,
+      "samples": 567,
+      "path_length_m": 0.8319,
+      "path_efficiency": 0.9015,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 88.9144,
+      "direction_reversals": 37,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.032,
+        2.08
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43562610229276894,
+      "recovery_times_s": [
+        4.416,
+        4.032,
+        2.08
+      ],
+      "max_recovery_s": 4.416,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 59,
+      "maze": "A",
+      "outcome": "success",
+      "outcome_step": 648,
+      "samples": 649,
+      "path_length_m": 0.8774,
+      "path_efficiency": 0.8548,
+      "turn_angle_error_deg": 1.77,
+      "wheel_effort": 105.2123,
+      "direction_reversals": 73,
+      "stop_and_go_events": 0,
+      "collision_episodes": 1,
+      "wall_hug_durations_s": [
+        10.752
+      ],
+      "max_wall_hug_s": 10.752,
+      "contact_fraction": 0.5177195685670262,
+      "recovery_times_s": [
+        10.752
+      ],
+      "max_recovery_s": 10.752,
+      "stuck_events": 0
+    },
+    {
+      "trial_id": 60,
+      "maze": "B",
+      "outcome": "success",
+      "outcome_step": 570,
+      "samples": 571,
+      "path_length_m": 0.8343,
+      "path_efficiency": 0.8989,
+      "turn_angle_error_deg": 0.02,
+      "wheel_effort": 89.556,
+      "direction_reversals": 45,
+      "stop_and_go_events": 0,
+      "collision_episodes": 3,
+      "wall_hug_durations_s": [
+        5.088,
+        4.064,
+        2.08
+      ],
+      "max_wall_hug_s": 5.088,
+      "contact_fraction": 0.43257443082311736,
+      "recovery_times_s": [
+        4.384,
+        4.064,
+        2.08
+      ],
+      "max_recovery_s": 4.384,
+      "stuck_events": 0
+    }
+  ]
+}
