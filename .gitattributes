@@ -1,0 +1,2 @@
+# Preserve exact bytes on checkout (mixed-origin prose and reproducibility data).
+* -text
